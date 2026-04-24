@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Contact Phone Book System/1.0.0": {
+        "runtime": {
+          "Contact Phone Book System.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Contact Phone Book System/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

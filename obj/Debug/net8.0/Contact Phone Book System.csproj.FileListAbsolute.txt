@@ -1,0 +1,14 @@
+C:\Users\DELL\RiderProjects\Contact Phone Book System\bin\Debug\net8.0\Contact Phone Book System.exe
+C:\Users\DELL\RiderProjects\Contact Phone Book System\bin\Debug\net8.0\Contact Phone Book System.deps.json
+C:\Users\DELL\RiderProjects\Contact Phone Book System\bin\Debug\net8.0\Contact Phone Book System.runtimeconfig.json
+C:\Users\DELL\RiderProjects\Contact Phone Book System\bin\Debug\net8.0\Contact Phone Book System.dll
+C:\Users\DELL\RiderProjects\Contact Phone Book System\bin\Debug\net8.0\Contact Phone Book System.pdb
+C:\Users\DELL\RiderProjects\Contact Phone Book System\obj\Debug\net8.0\Contact Phone Book System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\RiderProjects\Contact Phone Book System\obj\Debug\net8.0\Contact Phone Book System.AssemblyInfoInputs.cache
+C:\Users\DELL\RiderProjects\Contact Phone Book System\obj\Debug\net8.0\Contact Phone Book System.AssemblyInfo.cs
+C:\Users\DELL\RiderProjects\Contact Phone Book System\obj\Debug\net8.0\Contact Phone Book System.csproj.CoreCompileInputs.cache
+C:\Users\DELL\RiderProjects\Contact Phone Book System\obj\Debug\net8.0\Contact Phone Book System.dll
+C:\Users\DELL\RiderProjects\Contact Phone Book System\obj\Debug\net8.0\refint\Contact Phone Book System.dll
+C:\Users\DELL\RiderProjects\Contact Phone Book System\obj\Debug\net8.0\Contact Phone Book System.pdb
+C:\Users\DELL\RiderProjects\Contact Phone Book System\obj\Debug\net8.0\Contact Phone Book System.genruntimeconfig.cache
+C:\Users\DELL\RiderProjects\Contact Phone Book System\obj\Debug\net8.0\ref\Contact Phone Book System.dll

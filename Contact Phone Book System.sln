@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Contact Phone Book System", "Contact Phone Book System.csproj", "{DE34AD38-391D-435D-8D0E-D31D820858E6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DE34AD38-391D-435D-8D0E-D31D820858E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE34AD38-391D-435D-8D0E-D31D820858E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE34AD38-391D-435D-8D0E-D31D820858E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE34AD38-391D-435D-8D0E-D31D820858E6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
